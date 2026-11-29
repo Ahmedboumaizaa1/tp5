@@ -1,0 +1,39 @@
+name: waiting_room_app2
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  supabase_flutter: ^2.18.3
+  flutter_dotenv: ^5.1.0
+
+  # --- Workshop 5 ---
+  sqflite: ^2.3.0          # base SQLite locale
+  path_provider: ^2.1.1
+  path: ^1.9.0             # construire le chemin de la base
+  geolocator: ^11.0.0      # position GPS
+  uuid: ^4.0.0             # ids générés hors ligne
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.9
+
+  # --- Workshop 5 ---
+  sqflite_common_ffi: ^2.3.0+2   # SQLite pour les tests (sans émulateur)
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
